@@ -1,3 +1,5 @@
+## UPDATE: 28-05-2021, 19:28
+
 # Welcome to API Documentation
 
 ## Features
@@ -16,7 +18,7 @@
 
 Dev : `https://herb.azzic.xyz`
 
-Prod : Comingsoon
+Prod : `https://herb-bangjek-oiabruca3q-et.a.run.app/`
 
 ### Register
 
