@@ -1,5 +1,8 @@
-## UPDATE: 28-05-2021, 19:28
-
+## UPDATE: 29-05-2021, 8:58
+### Logs
+```
+Update typos on detail of herb enpoint
+```
 # Welcome to API Documentation
 
 ## Features
