@@ -150,7 +150,7 @@ Querystring URI
 
 ```Next version, API needs token to retrieve data (After login fixed)```
 
-Path : `/api/v1/herbs/<uuid>`
+Path : `/api/v1/herb/<uuid>`
 
 Method : `GET`
 
